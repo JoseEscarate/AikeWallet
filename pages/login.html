@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alke Wallet - Iniciar Sesión</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body class="login-page">
+    <div class="container-fluid h-100">
+        <div class="row h-100">
+            <!-- Columna izquierda - Información -->
+            <div class="col-lg-6 d-none d-lg-flex bg-primary text-white align-items-center justify-content-center">
+                <div class="text-center p-5">
+                    <i class="fas fa-wallet fa-5x mb-4"></i>
+                    <h2 class="display-4 fw-bold mb-3">Alke Wallet</h2>
+                    <p class="lead">Tu solución financiera digital</p>
+                    <div class="mt-5">
+                        <div class="mb-3">
+                            <i class="fas fa-shield-alt fa-2x mb-2"></i>
+                            <p>Seguridad garantizada</p>
+                        </div>
+                        <div class="mb-3">
+                            <i class="fas fa-mobile-alt fa-2x mb-2"></i>
+                            <p>Acceso desde cualquier dispositivo</p>
+                        </div>
+                        <div class="mb-3">
+                            <i class="fas fa-clock fa-2x mb-2"></i>
+                            <p>Transacciones instantáneas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Columna derecha - Formulario de login -->
+            <div class="col-lg-6 d-flex align-items-center justify-content-center">
+                <div class="login-container">
+                    <div class="text-center mb-4 d-lg-none">
+                        <i class="fas fa-wallet fa-3x text-primary mb-3"></i>
+                        <h2 class="fw-bold">Alke Wallet</h2>
+                    </div>
+                    
+                    <h3 class="text-center mb-4">Iniciar Sesión</h3>
+                    
+                    <form id="loginForm">
+                        <div class="mb-3">
+                            <label for="username" class="form-label">
+                                <i class="fas fa-user me-2"></i>Usuario
+                            </label>
+                            <input type="text" class="form-control" id="username" placeholder="Ingresa tu usuario" required>
+                            <div class="invalid-feedback">Por favor ingresa tu usuario</div>
+                        </div>
+                        
+                        <div class="mb-3">
+                            <label for="password" class="form-label">
+                                <i class="fas fa-lock me-2"></i>Contraseña
+                            </label>
+                            <input type="password" class="form-control" id="password" placeholder="Ingresa tu contraseña" required>
+                            <div class="invalid-feedback">Por favor ingresa tu contraseña</div>
+                        </div>
+                        
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="rememberMe">
+                            <label class="form-check-label" for="rememberMe">
+                                Recordarme
+                            </label>
+                        </div>
+                        
+                        <div class="alert alert-info">
+                            <small><i class="fas fa-info-circle me-2"></i>
+                            Demo: Usuario: <strong>demo</strong> / Contraseña: <strong>1234</strong></small>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary w-100 py-2">
+                            <i class="fas fa-sign-in-alt me-2"></i>Ingresar
+                        </button>
+                    </form>
+                    
+                    <div class="text-center mt-4">
+                        <a href="#" class="text-decoration-none">¿Olvidaste tu contraseña?</a>
+                    </div>
+                    
+                    <div class="text-center mt-3">
+                        <a href="../index.html" class="text-muted">
+                            <i class="fas fa-arrow-left me-2"></i>Volver al inicio
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+</body>
+</html>
